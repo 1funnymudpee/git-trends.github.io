@@ -1,6 +1,6 @@
 ---
-snapshot_date: 2026-11-30
-generated_at: 2026-11-30T07:08:52.070Z
+snapshot_date: 2026-12-07
+generated_at: 2026-12-07T07:07:45.341Z
 model: gpt-5.4
 ---
 
